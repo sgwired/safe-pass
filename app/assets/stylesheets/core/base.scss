@@ -4,8 +4,11 @@ body {
 
 a.logo {
     text-decoration: none;
-    // color: $gray-900;
-    // font-weight: 700;
     display: flex;
     margin-bottom: 0;
+}
+
+.form-control.input-with-errors {
+    border: 3px solid $danger;
+   
 }
